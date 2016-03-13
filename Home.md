@@ -20,6 +20,8 @@ Minimum Viable Product is planned for release this spring.
 Available on [wiki](http://github.com/graphiy/kms/wiki).
 
 ### [Project development](https://trello.com/b/W1Zvc6Pn/kms)
-Fully open for everyone on [Trello](https://trello.com/b/W1Zvc6Pn/kms). And we would highly appreciate your feedback. Please, file an [issue](https://github.com/Graphiy/kms/issues) or drop a letter to [Dmitra](http://dmitra.com/contact)
+Fully open for everyone on [Trello](https://trello.com/b/W1Zvc6Pn/kms).  
+We highly appreciate your feedback!  
+Please, vote for [features](https://trello.com/b/W1Zvc6Pn/kms), file an [issue](https://github.com/Graphiy/kms/issues), or drop a [letter to Dmitra](http://dmitra.com/contact)
 
 Graphiy is open-source proprietary product available now for free.  
