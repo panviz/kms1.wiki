@@ -16,8 +16,8 @@ It is now in active development. And first functional prototype is already relea
 It is planned to be updated to second version based on customer feedback.  
 Minimum Viable Product is planned for release this spring.
 
-### [Project description and documentation](http://graphiy.com/graphiy/kms/wiki).
-Available on [wiki](http://graphiy.com/graphiy/kms/wiki).
+### [Project description and documentation](http://github.com/graphiy/kms/wiki).
+Available on [wiki](http://github.com/graphiy/kms/wiki).
 
 ### [Project development](https://trello.com/b/W1Zvc6Pn/kms)
 Fully open for everyone on [Trello](https://trello.com/b/W1Zvc6Pn/kms). And we would highly appreciate your feedback. Please, file an [issue](https://github.com/Graphiy/kms/issues) or drop a letter to [Dmitra](http://dmitra.com/contact)
