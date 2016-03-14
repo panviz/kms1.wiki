@@ -1,11 +1,11 @@
-Graphiy is a graph management tool. That is why its navigation view is naturally a graph visualization.
+Graphiy is a graph management tool. Naturally its navigation view is a graph visualization.
 
 ### Criteria for visualization
-- Mental map preservation on change
+- Mental map preservation on data change
 - Space efficiency
 - Simplicity
 - Nodes relatedness
-- Navigation 
+- Navigation
 
 There are some important problems in well-known interface we all are used to.  
 ### Tree structure (hierarchies) problems
