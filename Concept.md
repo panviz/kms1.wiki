@@ -1,7 +1,7 @@
 ## Basics
 The memory of the system is a graph.  
-There are only two main features to store content in Graphiy.CMS. *This makes SIMPLICITY.*  
-Item and it's relations - links.
+There are only two ways to store content in Graphiy.CMS. *This makes SIMPLICITY.*  
+Item and its relations - links.
 
 ## Item | Element | Unit
 This is supposed to be atomic indivisible unit. Same as human have some finite form of notion of something - it is stored in the system as an Item. Indivisable means that it will be displayed as a single piece. But further investigation (processing) of it may discover more links to subitems in it.  
