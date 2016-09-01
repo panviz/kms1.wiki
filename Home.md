@@ -30,6 +30,7 @@ Minimum Viable Product is planned for release this summer.
 ### [Roadmap](https://trello.com/b/W1Zvc6Pn/kms)
 Knowledge Management System for personal use
 Product development is open for everyone on [Trello](https://trello.com/b/W1Zvc6Pn/kms). Please, vote for [features](https://trello.com/b/W1Zvc6Pn/kms).
+There is also the long-term [development plan](./plan)
 
 ### [Project documentation - Wiki](http://github.com/graphiy/kms/wiki)
 Feel free to file an [issue](https://github.com/Graphiy/kms/issues), or drop a [letter to Dmitra](http://dmitra.com/contact)
@@ -37,3 +38,5 @@ We highly appreciate your feedback!
 
 ### [Open-source](https://github.com/Graphiy/kms)
 Graphiy is an open source proprietary product available now for free.  
+
+### [Usage](./usage)

@@ -6,7 +6,7 @@ Item and it's relations are links.
 *This makes SIMPLICITY.*
 
 ## Item | Element | Unit
-Every piece of information is an Item just like our thought or memory. It may be anything: just a word, number, date, url, or a bigger chunk of text, separate file or even binary data: image, video.
+Every piece of information is an Item just like our thoughts or memory. It may be anything: just a word, number, date, url, or a bigger chunk of text, separate file or even binary data: image, video.
 
 *This makes UNIVERSALITY.*  
 
