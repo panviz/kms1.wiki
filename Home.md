@@ -9,7 +9,7 @@ Researchers, analysts, managers face the problem of instantly growing amount of 
 1. Reinforced search  
 Graphiy integrates user’s services and tracks connections between data used. This gives user an ability to reveal their knowledge by associations. Usually, 2-5 related things are enough to find any context. This makes classic full-text search redundant.  
 2. Automatic mind-map interface.  
-Many of you used mind-managers and many did it only once. It is good to see the big picture but it’s extra work to build and sync it.	Graphiy provides access to live data, thus giving you mind-map interface for free.  
+Many of you used mind-managers and many did it only for a single map. It is good to see the big picture but it’s extra work to build and sync it.	Graphiy provides access to live data, thus giving you mind-map interface for free.  
 3. Benefit of knowledge not a raw data.  
 MS Office file, online document, email, photo might have the information about same thing. Usually you collect that bit by bit from different sources, while you would like to see it as a single entity. That is exactly what Graphiy does.  
 
@@ -28,12 +28,12 @@ Minimum Viable Product is planned for release this summer.
   Basis for Artificial Intelligence knowledge processor aka semantic reasoner.  
 
 ### [Roadmap](https://trello.com/b/W1Zvc6Pn/kms)
-Knowledge Management System for personal use
-Product development is open for everyone on [Trello](https://trello.com/b/W1Zvc6Pn/kms). Please, vote for [features](https://trello.com/b/W1Zvc6Pn/kms).
+Knowledge Management System for personal use  
+Product development is open for everyone on [Trello](https://trello.com/b/W1Zvc6Pn/kms). Please, vote for [features](https://trello.com/b/W1Zvc6Pn/kms).  
 There is also the long-term [development plan](./plan)
 
 ### [Project documentation - Wiki](http://github.com/graphiy/kms/wiki)
-Feel free to file an [issue](https://github.com/Graphiy/kms/issues), or drop a [letter to Dmitra](http://dmitra.com/contact)
+Feel free to file an [issue](https://github.com/Graphiy/kms/issues), or drop a [letter to Dmitra](http://dmitra.com/contact)  
 We highly appreciate your feedback!  
 
 ### [Open-source](https://github.com/Graphiy/kms)

@@ -13,7 +13,7 @@ ID of linked Item and integer weight.
 ## Itemtype
 Here comes the tricky part. Contemporary graph databases store Items along with metadata. Same goes for links. They all have a type. Making typed links between items is like putting verbs into a sentence: “John” -likes-> “Boston”. And having Item typed is the way to define the context of the specific information. Here "John" is a “Person” type and “Boston” is a “City” type. That's definitely an abstraction of some kind. Human thoughts and memories don't have types as well as associations.
 
-Type is all about what this Item is linked too.
+Type is all about what this Item is linked to.
 
 Items which comply with rules of a specific itemtype are considered to be of that type.  
 E.g.: Item linked with “Image”, which is linked with “itemtype” is considered by System as an image. And will be displayed according to the extension - another neighbour item linked with “itemextension”.  
