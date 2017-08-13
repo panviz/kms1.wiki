@@ -1,7 +1,7 @@
 ## Search / Find	
-Search works by value. But pluck all items for each search is a big overhead. So, by default search works by [Tags](./Implementation#Tag).
-In this way we limit the quantity of searched nodes by children of specific one.
-There wouldn't be more "tag" items than actually can be searched instantly and often. Even the whole English dictionary and phrazes vocabulary for all specific themes is not too big for the purpose.
+Search works by value. But pluck all items for each search is a big overhead. So, by default search works by [Tags](./Implementation#Tag).  
+In this way we limit the quantity of searched nodes by children of specific one.  
+There wouldn't be more "tag" items than actually can be searched instantly and often. Even the whole English dictionary and phrazes vocabulary for all specific themes is not too big for the purpose.  
 This way we can search by certain "itemtype" too. And generally search can be performed by any specific item's children.
 ## Navigate
 change viewing part of item
@@ -15,17 +15,17 @@ remove item and all its links
 ## Link
 group1 with group2. One of groups is usually single item
 ## Unlink
-group1 from group2
+group1 from group2  
   one - all, one - children, one - end children
 ## Convert
 change item's content by convertion function unlink from previous itemtype and link with new one
 ## Sort
-reorder items by value of one of its children which is linked with "sort by item"
-  same as Filter, extends Search functionality 
-  reveals Items relations with linear scales, like Time 
+reorder items by value of one of its children which is linked with "sort by item"  
+  same as Filter, extends Search functionality   
+  reveals Items relations with linear scales, like Time   
   - applicable only for layouts with order (like List)
 ## Filter
-hide items from group1 which is not linked to group2
+hide items from group1 which is not linked to group2  
   basically an inherent part of Search, which can narrow selection 
 ## Zoom
 increase/decrease item's size
