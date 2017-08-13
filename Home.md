@@ -14,9 +14,10 @@ Many of you used mind-managers and many did it only for a single map. It is good
 MS Office file, online document, email, photo might have the information about same thing. Usually you collect that bit by bit from different sources, while you would like to see it as a single entity. That is exactly what Graphiy does.  
 
 ### [Prototype Live Demo](http://graphiy.com)
-It is now in active development. First functional prototype is already released on the 02/29/2016 and is available for preview at [Graphiy.com](http://graphiy.com).  
+It is now in active development.  
+First functional prototype is already released on the 02/29/2016 and is available for preview at [Graphiy.com](http://graphiy.com).  
 It is planned to be updated to the second version based on the customer feedback.  
-Minimum Viable Product is planned for release this summer.
+Minimum Viable Product is planned for release this fall.
 
 ### [Concept & Principles](./concept)
 - The product is based on general-purpose graph/network data editing software.

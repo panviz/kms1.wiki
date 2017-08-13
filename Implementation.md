@@ -31,7 +31,11 @@ See [List of itemtypes](./itemtypes)
 
 ## View
 May be considered as a special provider - a bridge between User and data source (Provider). See [Interface](./interface)
-[Graph](./graph-view)
+
+### List of views
+- Editor
+- List
+- [Graph](./graph-view)
 
 ## [Actions](./action)
 List of actions available to perform with items
