@@ -24,13 +24,14 @@ This is the concept of storing composite senses. Same principle applies to makin
 
 Implementation of itemtype is a *Functional module* which can retrieve Items of its type from Graph.
 
-See [itemtypes](./Itemtype)
+See [List of itemtypes](./itemtypes)
 
 ## Provider
 *Functional module* which can extract Items from specific storages to Graph and vice versa.
 
 ## View
-May be considered as a special provider - a bridge between User and data source (Provider). See [Interface](./interface/Interface)
+May be considered as a special provider - a bridge between User and data source (Provider). See [Interface](./interface)
+[Graph](./graph-view)
 
-## [Actions](./interface/Action)
+## [Actions](./action)
 List of actions available to perform with items
